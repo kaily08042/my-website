@@ -1,0 +1,345 @@
+<!DOCTYPE html><html lang="en"><head><meta name="x-poe-datastore-behavior" content="local_only"><meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://code.jquery.com https://unpkg.com https://d3js.org https://threejs.org https://cdn.plot.ly https://stackpath.bootstrapcdn.com https://maps.googleapis.com https://cdn.tailwindcss.com https://ajax.googleapis.com https://kit.fontawesome.com https://cdn.datatables.net https://maxcdn.bootstrapcdn.com https://code.highcharts.com https://tako-static-assets-production.s3.amazonaws.com https://www.youtube.com https://fonts.googleapis.com https://fonts.gstatic.com https://pfst.cf2.poecdn.net https://puc.poecdn.net https://i.imgur.com https://wikimedia.org https://*.icons8.com https://*.giphy.com https://picsum.photos https://images.unsplash.com; frame-src 'self' https://www.youtube.com https://trytako.com; child-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlens Mobile — Pro Camera Phones for Fans | Rent in HK</title>
+<meta name="description" content="Rent flagship camera phones in Hong Kong for concerts and fan events. Capture ultra-clear zoom without buying a new phone. Galaxy S23/S24/S25 Ultra, iPhone 16/17 Pro Max.">
+<style>
+  :root{
+    --bg:#0b0d14;
+    --card:#121622;
+    --accent:#7be0ff;
+    --accent-2:#ff5fa2;
+    --text:#e8eef7;
+    --muted:#a8b3c7;
+    --success:#20d27c;
+    --warning:#ffcc66;
+    --brand:#5b8cff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(1200px 600px at 80% -10%, #1a2340, #0b0d14 60%), var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.45}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:20px}
+  header{
+    position:sticky;top:0;backdrop-filter:blur(10px);
+    background:linear-gradient(180deg, rgba(11,13,20,.85), rgba(11,13,20,.35) 70%, transparent);
+    z-index:50;border-bottom:1px solid rgba(255,255,255,.06)
+  }
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:10px 6px}
+  .brand{display:flex;gap:10px;align-items:center}
+  .logo{width:36px;height:36px;border-radius:10px;background:
+    conic-gradient(from 210deg, var(--accent), var(--accent-2), var(--brand), var(--accent));
+    box-shadow:0 0 40px rgba(123,224,255,.35) inset, 0 10px 20px rgba(0,0,0,.4)}
+  .brand b{letter-spacing:.3px}
+  nav{display:flex;gap:14px;font-size:14px;flex-wrap:wrap}
+  nav a{text-decoration:none;color:var(--muted)}
+  nav a:hover{color:var(--text)}
+  .hero{display:grid;grid-template-columns:1.1fr;gap:18px;align-items:center;padding:40px 6px 20px}
+  .badge{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 10px;color:var(--muted);font-size:12px;background:rgba(255,255,255,.03)}
+  h1{font-size:clamp(28px,5vw,42px);margin:8px 0 6px;line-height:1.15}
+  .lead{color:var(--muted);max-width:720px}
+  .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .btn{appearance:none;border:0;border-radius:12px;padding:12px 16px;font-weight:600;cursor:pointer}
+  .btn-primary{background:linear-gradient(135deg, var(--brand), var(--accent));color:#06101c;box-shadow:0 8px 30px rgba(91,140,255,.35)}
+  .btn-outline{background:transparent;border:1px solid rgba(255,255,255,.16);color:var(--text)}
+  .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;color:var(--muted);font-size:13px}
+  .grid{display:grid;gap:16px}
+  @media(min-width:880px){
+    .hero{grid-template-columns:1.1fr .9fr}
+  }
+  /* Phone showcase (CSS-rendered mockups) */
+  .phones{position:relative;min-height:360px;display:flex;align-items:center;justify-content:center}
+  .phone{
+    width:180px;height:360px;border-radius:26px;background:linear-gradient(180deg,#0f1424,#0a0e18);
+    border:1px solid rgba(255,255,255,.12);position:absolute;box-shadow:0 30px 60px rgba(0,0,0,.5), 0 0 80px rgba(91,140,255,.12) inset;
+    overflow:hidden
+  }
+  .phone:before{content:"";position:absolute;inset:8px;border-radius:22px;border:1px solid rgba(255,255,255,.08)}
+  .screen{
+    position:absolute;inset:14px;border-radius:18px;background:
+      radial-gradient(120px 80px at 70% 20%, rgba(255,95,162,.35), transparent 60%),
+      radial-gradient(160px 100px at 30% 80%, rgba(123,224,255,.35), transparent 60%),
+      linear-gradient(180deg, #101836, #0b0f1e);
+    overflow:hidden
+  }
+  .status{position:absolute;top:8px;left:10px;right:10px;height:6px;border-radius:10px;background:rgba(255,255,255,.06)}
+  .camera-bump{
+    position:absolute;top:10px;left:12px;width:18px;height:18px;border-radius:50%;
+    background:radial-gradient(circle at 40% 40%, #223, #000);box-shadow:0 0 8px rgba(0,0,0,.6) inset, 0 0 10px rgba(123,224,255,.25)
+  }
+  .lens{position:absolute;bottom:18px;right:14px;width:70px;height:70px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, #6cf, #124), #000;
+    box-shadow:0 10px 30px rgba(0,0,0,.6), 0 0 50px rgba(123,224,255,.25)}
+  .glow{position:absolute;inset:-20px;background:radial-gradient(220px 120px at 60% 90%, rgba(91,140,255,.25), transparent 60%);pointer-events:none}
+  .p1{transform:rotate(-10deg) translate(-120px, 0)}
+  .p2{transform:translate(0, -10px);z-index:2}
+  .p3{transform:rotate(12deg) translate(120px, 10px)}
+  @media(max-width:560px){
+    .phone{width:150px;height:300px}
+  }
+  /* Feature cards */
+  .cards{display:grid;grid-template-columns:1fr;gap:14px;margin-top:8px}
+  @media(min-width:740px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px}
+  .card h3{margin:8px 0 6px;font-size:18px}
+  .meta{color:var(--muted);font-size:13px}
+  /* Plans */
+  .plans{display:grid;grid-template-columns:1fr;gap:14px;margin-top:6px}
+  @media(min-width:880px){.plans{grid-template-columns:repeat(3,1fr)}}
+  .plan{background:linear-gradient(180deg, rgba(123,224,255,.08), rgba(255,255,255,.02));border:1px solid rgba(123,224,255,.2);border-radius:16px;padding:16px;position:relative}
+  .plan h4{margin:0 0 8px}
+  .price{font-size:26px;font-weight:800}
+  .small{font-size:13px;color:var(--muted)}
+  .tag{position:absolute;top:12px;right:12px;background:linear-gradient(135deg, var(--accent-2), #ff8ec2);color:#240d18;font-size:11px;font-weight:800;padding:6px 8px;border-radius:999px}
+  /* Steps */
+  .steps{display:grid;grid-template-columns:1fr;gap:12px;margin-top:8px}
+  @media(min-width:740px){.steps{grid-template-columns:repeat(4,1fr)}}
+  .step{background:linear-gradient(180deg, rgba(255,255,255,.02), transparent);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:14px}
+  /* Footer */
+  footer{margin-top:28px;padding:18px 6px;color:var(--muted);border-top:1px solid rgba(255,255,255,.08)}
+  .contact{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+  .contact a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--text);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:10px 12px;border-radius:12px}
+  .note{font-size:12px;color:var(--muted)}
+  /* Simple marquee for social proof */
+  .marquee{overflow:hidden;mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)}
+  .marquee-track{display:flex;gap:24px;animation:scroll 26s linear infinite;white-space:nowrap;font-size:13px;color:var(--muted)}
+  @keyframes scroll{from{transform:translateX(0)} to{transform:translateX(-50%)}}
+</style>
+<script src="https://puc.poecdn.net/authenticated_preview_page/syncedState.3f7572448765332f3047.js"></script></head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <b>Starlens Mobile</b><br>
+          <span style="color:var(--muted);font-size:12px">Pro Camera Phones for Fans — Rent in Hong Kong</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#models">Models</a>
+        <a href="#plans">Plans</a>
+        <a href="#how">How it works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-label="Hero">
+      <div>
+        <span class="badge">No camera needed • Ultra-clear concert shots • Same day pickup</span>
+        <h1>Get concert‑ready zoom without buying a new phone</h1>
+        <p class="lead">
+          Rent flagship camera phones with 5×–10× optical zoom and night mode. Ideal for K‑pop, C‑pop, fan signs, and stadium tours in Hong Kong. Keep your own phone for messaging; use ours for crystal‑clear photos and 4K videos.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#plans">Book now — from HK$168/day</a>
+          <a class="btn btn-outline" href="#models">See models &amp; specs</a>
+        </div>
+        <div class="trust">
+          <span>Instant deposit hold, no long contracts</span>
+          <span>•</span>
+          <span>English / Cantonese / Mandarin support</span>
+          <span>•</span>
+          <span>Pickup: Mong Kok / Causeway Bay • Courier available</span>
+        </div>
+      </div>
+      <div class="phones" aria-hidden="true">
+        <div class="phone p1">
+          <div class="screen">
+            <div class="status"></div>
+            <div class="camera-bump"></div>
+            <div class="lens"></div>
+            <div class="glow"></div>
+          </div>
+        </div>
+        <div class="phone p2">
+          <div class="screen">
+            <div class="status"></div>
+            <div class="camera-bump"></div>
+            <div class="lens"></div>
+            <div class="glow"></div>
+          </div>
+        </div>
+        <div class="phone p3">
+          <div class="screen">
+            <div class="status"></div>
+            <div class="camera-bump"></div>
+            <div class="lens"></div>
+            <div class="glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="grid" aria-label="Key features">
+      <div class="cards">
+        <div class="card">
+          <h3>Pro‑level zoom for arenas</h3>
+          <p class="meta">10× optical and up to 100× hybrid zoom on Galaxy Ultra; 5× optical on iPhone Pro Max with superb stabilization. Perfect for stage close‑ups from the stands.</p>
+        </div>
+        <div class="card">
+          <h3>Night mode that loves light sticks</h3>
+          <p class="meta">Large sensors and multi‑frame processing reduce noise in dim venues, keeping faces sharp and colors vibrant.</p>
+        </div>
+        <div class="card">
+          <h3>4K video with steady shot</h3>
+          <p class="meta">Shoot 4K60 stabilized clips for fancams. Slow‑motion and HDR options available on selected models.</p>
+        </div>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3>Fast setup, zero learning curve</h3>
+          <p class="meta">We pre‑install essentials: Google Drive/Dropbox, Airdrop/Quick Share tutorials, and battery‑saving profiles.</p>
+        </div>
+        <div class="card">
+          <h3>Data-safe and hygienic</h3>
+          <p class="meta">Devices are wiped after every rental, UV‑sanitized, and provided with a fresh case and screen protector if needed.</p>
+        </div>
+        <div class="card">
+          <h3>Flexible pickup &amp; support</h3>
+          <p class="meta">Same‑day pickup in Mong Kok / Causeway Bay; HK‑wide courier. On‑site hotline during major concerts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="models" style="margin-top:14px">
+      <h2>Models you can rent</h2>
+      <p class="meta">Choose what fits your seat and shooting style. All units include at least 256 GB storage and a fast charger.</p>
+      <div class="plans">
+        <div class="plan">
+          <div class="tag">Best value</div>
+          <h4>Galaxy S23 Ultra / S24 Ultra</h4>
+          <p class="small">10× optical periscope, excellent 30×–50× hybrid. Great for stadiums.</p>
+          <div class="price">HK$168/day</div>
+          <p class="small">Deposit hold: HK$1,000 • 256 GB</p>
+          <a class="btn btn-primary" href="#contact">Reserve Galaxy Ultra</a>
+        </div>
+        <div class="plan">
+          <h4>Galaxy S25 Ultra</h4>
+          <p class="small">Next‑gen sensor and AI zoom refinement for cleaner long range.</p>
+          <div class="price">HK$228/day</div>
+          <p class="small">Deposit hold: HK$1,500 • 512 GB</p>
+          <a class="btn btn-primary" href="#contact">Reserve S25 Ultra</a>
+        </div>
+        <div class="plan">
+          <div class="tag" style="background:linear-gradient(135deg, var(--brand), var(--accent));color:#06101c">Most popular</div>
+          <h4>iPhone 16 Pro Max / 17 Pro Max</h4>
+          <p class="small">5× optical with superb stabilization and skin tones. Great for handheld fancams.</p>
+          <div class="price">HK$198/day</div>
+          <p class="small">Deposit hold: HK$1,200 • 256–512 GB</p>
+          <a class="btn btn-primary" href="#contact">Reserve iPhone Pro Max</a>
+        </div>
+      </div>
+      <p class="note">Brand names belong to their respective owners. We are an independent rental provider.</p>
+    </section>
+
+    <section id="plans" style="margin-top:10px">
+      <h2>Limited offers for concert season</h2>
+      <div class="plans">
+        <div class="plan">
+          <h4>Fan Duo Pack</h4>
+          <p class="small">Rent 2 devices for the same event</p>
+          <div class="price">Save 10%</div>
+          <p class="small">Mix &amp; match any models</p>
+          <a class="btn btn-outline" href="#contact">Claim offer</a>
+        </div>
+        <div class="plan">
+          <h4>3‑Day Pass</h4>
+          <p class="small">Pick Fri, return Mon</p>
+          <div class="price">From HK$429</div>
+          <p class="small">Best for 2‑ or 3‑night tours</p>
+          <a class="btn btn-outline" href="#contact">Book weekend</a>
+        </div>
+        <div class="plan">
+          <h4>Student Perk</h4>
+          <p class="small">Show valid student ID</p>
+          <div class="price">Extra 5% off</div>
+          <p class="small">Applied at pickup</p>
+          <a class="btn btn-outline" href="#contact">Check eligibility</a>
+        </div>
+      </div>
+      <div class="marquee" style="margin-top:12px">
+        <div class="marquee-track">
+          <span>“Zoomed from row 30 and still crisp!”</span>
+          <span>•</span>
+          <span>Over 1,200 fan rentals since 2023</span>
+          <span>•</span>
+          <span>Live hotline during shows at AsiaWorld‑Expo &amp; HK Coliseum</span>
+          <span>•</span>
+          <span>Free backup battery on request</span>
+          <span>•</span>
+          <span>Quick export to Airdrop/Drive after the show</span>
+          <span>•</span>
+          <span>“No more grainy fancams!”</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" style="margin-top:14px">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step">
+          <h4>1) Reserve online</h4>
+          <p class="small">Tell us your event date, venue, and preferred model.</p>
+        </div>
+        <div class="step">
+          <h4>2) Pickup or courier</h4>
+          <p class="small">Mong Kok / Causeway Bay pickup, or HK$40 courier.</p>
+        </div>
+        <div class="step">
+          <h4>3) Shoot with presets</h4>
+          <p class="small">We hand you concert presets and a fresh case.</p>
+        </div>
+        <div class="step">
+          <h4>4) Return &amp; export</h4>
+          <p class="small">Export via Airdrop / Quick Share / Drive, then a secure wipe.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="FAQs" style="margin-top:14px">
+      <h2>FAQs</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>What about venue rules?</h3>
+          <p class="meta">Most venues in HK allow phone recording but prohibit standalone cameras or monopods. Always follow staff instructions and artist policies.</p>
+        </div>
+        <div class="card">
+          <h3>Battery life?</h3>
+          <p class="meta">Expect 4–6 hours of mixed photo/video on a full charge. Free 10,000 mAh power bank available on request.</p>
+        </div>
+        <div class="card">
+          <h3>Insurance / damage?</h3>
+          <p class="meta">Minor wear is covered. For damage or loss, liability is capped at the device’s residual value minus your deposit. Full terms at pickup.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:14px">
+      <h2>Contact &amp; booking</h2>
+      <p class="meta">DM us with your event, dates, and model. We reply within 15 minutes during business hours.</p>
+      <div class="contact">
+        <a href="https://wa.me/85200000000" aria-label="WhatsApp">
+          <span>📱 WhatsApp +852 0000 0000</span>
+        </a>
+        <a href="mailto:hello@starlens.hk" aria-label="Email">
+          <span>✉️ hello@starlens.hk</span>
+        </a>
+        <a href="#" aria-label="IG">
+          <span>📸 @starlens.hk</span>
+        </a>
+      </div>
+      <p class="note">Service area: Hong Kong SAR. Business hours: Mon–Sun 11:00–21:30. Last‑minute bookings welcome.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <small>© 2025 Starlens Mobile Rental. Independent service. Samsung Galaxy and Apple iPhone are trademarks of their respective owners.</small>
+    </div>
+  </footer>
+
+
+</body></html>
